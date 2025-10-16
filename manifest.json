@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Bot Scheduler",
+  "version": "1.0",
+  "description": "Schedules a bot run via Control Room API.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "AA_icons16.png",
+      "48": "AA_icons48.png",
+      "128": "AA_icons128.png"
+    }
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://aaclouds-crp.my.automationanywhere.digital/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  }
+}
